@@ -13,6 +13,6 @@
 
 #Table 2 
 ## Columns
--Name
+-Teacher
 -Lesson Plan
 -Exercise_ID(Foreign Key)
