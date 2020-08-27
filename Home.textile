@@ -1,18 +1,29 @@
 #Table 1 
 ## Columns
 -ID
--Exercise #
--Book Title
--Author
--Positions(1/2,1,2,3,4,5,5+)
--Bowing(legato,detache,spiccato,staccato)
--Key(24 different keys)
--Level of difficulty(Beginner,Easy,Medium,Advanced,Expert)
--Focus
--Type(Piece, Etude)
+-Exercise # [decimal(3,1)]
+-Book Title [string]
+-Author [string]
+-Positions(1/2,1,2,3,4,5,5+) [string]
+-Bowing(legato,detache,spiccato,staccato) [string]
+-Key(24 different keys) [string]
+-Level of difficulty(Beginner,Easy,Medium,Advanced,Expert) [string]
+-Focus [string]
+-Type(Piece, Etude) [string]
 
 #Table 2 
 ## Columns
--Teacher
--Lesson Plan
--Exercise_ID(Foreign Key)
+-Objective [string]
+-Lesson Plan [text]
+-Exercise_id_1 (Foreign Key) [integer]
+-Exercise_id_2 (Foreign Key) [integer]
+-Exercise_id_3 (Foreign Key) [integer]
+-Exercise_id_4 (Foreign Key) [integer]
+-Exercise_id_5 (Foreign Key) [integer]
+-Teacher_id (Foreign Key) [integer]
+
+#Table 3
+-first_name [string]
+-last_name [string]
+-city [string]
+-state [string]
