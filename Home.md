@@ -1,4 +1,4 @@
-Table 1# 
+#Table 1 
 ## Columns
 -ID
 -Exercise #
@@ -11,7 +11,7 @@ Table 1#
 -Focus
 -Type(Piece, Etude)
 
-Table 2# 
+#Table 2 
 ## Columns
 -Name
 -Lesson Plan
