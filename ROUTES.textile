@@ -10,8 +10,8 @@
 /view -  Choice to search for exercises, a teacher, lessons or View profile
 
 #Four routes
-/exercise - Search exercises + see search results 
-/teacher - Search Teacher + see teacher page
+/exercise - Search exercises + see search results  - READ
+/teacher - Search Teacher + see teacher page - 
 /lesson - Search for a lesson based on objective + see search results
 /user - User views profile + Link to create a new lesson
 
