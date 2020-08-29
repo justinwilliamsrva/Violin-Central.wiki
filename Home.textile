@@ -12,6 +12,7 @@
 -Type(Piece, Etude) [string]
 -Image[string]
 -Link[string]
+-Book Description[text]
 
 #Table 2 
 ## Columns
