@@ -1,4 +1,4 @@
-# HTML ROUTES
+ HTML ROUTES
 /  - Login or Create Account
 / -  Choice to search for exercises, a teacher, or lessons
 /exercise - Search exercises and see search results
@@ -10,6 +10,6 @@
 /lesson/:lesson - See all plans
 
 
-# API ROUTES
+API ROUTES
 
 
