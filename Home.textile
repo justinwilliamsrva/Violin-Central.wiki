@@ -3,13 +3,15 @@
 -ID
 -Exercise # [decimal(3,1)]
 -Book Title [string]
--Author [string]
+-Author/Composer [string]
 -Positions(1/2,1,2,3,4,5,5+) [string]
 -Bowing(legato,detache,spiccato,staccato) [string]
 -Key(24 different keys) [string]
 -Level of difficulty(Beginner,Easy,Medium,Advanced,Expert) [string]
 -Focus [string]
 -Type(Piece, Etude) [string]
+-Image[string]
+-Link[string]
 
 #Table 2 
 ## Columns
