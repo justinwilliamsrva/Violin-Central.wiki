@@ -1,4 +1,4 @@
-# SEARCH PARAMETERS
+SEARCH PARAMETERS
 
 Positions:
 Bowing:
@@ -9,7 +9,7 @@ Type:
 
 
 
-# Search Results
+SEARCH RESULTS
 Book Title:
 Exercise:
 Image:
