@@ -1,13 +1,23 @@
  HTML ROUTES
+
+#First Screen
 /  - Login or Create Account
-/view -  Choice to search for exercises, a teacher, or lessons
-/exercise - Search exercises and see search results
-/teacher - Search Teacher and  see teacher page
-/lesson - Search for lesson based on objective and see search results
+
+#Screen to login
 /login - add a teacher
-/teacher/:teacher - See a teachers page
+
+#Once logged in user is given four options on the view page
+/view -  Choice to search for exercises, a teacher, lessons or View profile
+
+#Four routes
+/exercise - Search exercises + see search results 
+/teacher - Search Teacher + see teacher page
+/lesson - Search for a lesson based on objective + see search results
+/user - User views profile + Link to create a new lesson
+
+#Option from lesson page
 /lesson/add - add a lesson plan
-/lesson/:lesson - See all plans
+
 
 
 API ROUTES
